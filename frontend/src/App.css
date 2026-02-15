@@ -1,0 +1,55 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* Page container */
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 35px;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Blog card */
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 22px;
+  margin-bottom: 22px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+  backdrop-filter: blur(6px);
+}
+
+/* Hover animation */
+.card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Blog title */
+.card h2 {
+  margin: 0 0 10px;
+  color: #4b3f72;
+  font-size: 22px;
+}
+
+/* Blog content */
+.card p {
+  color: #555;
+  line-height: 1.7;
+  font-size: 15px;
+}
